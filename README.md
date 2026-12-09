@@ -1,6 +1,6 @@
-# Faith Adeboye
+# Adeboye Faith Aregbesola
 
-Automation and AI systems builder. I turn repeated manual work into pipelines that run unattended.
+Known as Faith Adeboye. Automation and AI systems builder. I turn repeated manual work into pipelines that run unattended.
 
 Ile-Ife, Nigeria. WAT, UTC+1. Open to remote roles in AI automation, solutions engineering, and
 data engineering.
